@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        img{
+            width: 200px;
+            
+        }
+    </style>
+    <title>Bóng đèn On Off</title>
+</head>
+<script>
+
+    function bat(){
+        document.getElementById("bat").style.display="block";
+        document.getElementById("tat").style.display="none";
+    }
+    function tat(){
+        document.getElementById("bat").style.display="none";
+        document.getElementById("tat").style.display="block";
+    }
+</script>
+<body>
+    <img src="./bong_den_tat.png" alt="Bóng đèn tắt" onclick="bat()" id="tat" style="display: block;">
+    <img src="./bong_den_bat.png" alt="Bóng đèn bật" onclick="tat()" id="bat" style="display: none;">
+    <br>
+    <input type="button" value="Bật" onclick="bat()">
+    <input type="button" value="Tắt" onclick="tat()">
+
+
+</body>
+</html>
